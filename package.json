@@ -1,0 +1,15 @@
+{
+  "name": "cah-monorepo",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix cms install && npm --prefix frontend install",
+    "migrate": "npm --prefix backend run migrations",
+    "seed": "npm --prefix backend run seed",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:cms": "npm --prefix cms run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:cms": "npm --prefix cms run build",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}

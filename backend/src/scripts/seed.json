@@ -1,0 +1,183 @@
+{
+  "users": [],
+  "regions": [
+    {
+      "id": "us-region",
+      "name": "United States",
+      "currency_code": "usd",
+      "tax_rate": 0,
+      "countries": [
+        "us"
+      ],
+      "payment_providers": [
+        "manual"
+      ],
+      "fulfillment_providers": [
+        "manual"
+      ]
+    }
+  ],
+  "shipping_options": [],
+  "products": [
+    {
+      "title": "Cards Against Humanity",
+      "handle": "cards-against-humanity",
+      "description": "The original game. Draw a black card, play your funniest white card, and make terrible decisions with friends.",
+      "thumbnail": "https://placehold.co/600x400/000000/FFFFFF?text=Base+Game",
+      "images": [
+        "https://placehold.co/600x400/000000/FFFFFF?text=Base+Game"
+      ],
+      "options": [
+        {
+          "title": "Edition"
+        }
+      ],
+      "variants": [
+        {
+          "title": "Standard",
+          "sku": "CAH-BASE-001",
+          "inventory_quantity": 500,
+          "prices": [
+            {
+              "amount": 2500,
+              "currency_code": "usd"
+            }
+          ],
+          "options": [
+            {
+              "value": "Standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "More Cards Against Humanity",
+      "handle": "more-cah",
+      "description": "A 300-card expansion with 75 black cards and 225 white cards.",
+      "thumbnail": "https://placehold.co/600x400/000000/FFFFFF?text=More+CAH",
+      "images": [
+        "https://placehold.co/600x400/000000/FFFFFF?text=More+CAH"
+      ],
+      "options": [
+        {
+          "title": "Edition"
+        }
+      ],
+      "variants": [
+        {
+          "title": "Standard",
+          "sku": "CAH-MORE-001",
+          "inventory_quantity": 500,
+          "prices": [
+            {
+              "amount": 1000,
+              "currency_code": "usd"
+            }
+          ],
+          "options": [
+            {
+              "value": "Standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Red Box",
+      "handle": "red-box",
+      "description": "The Red Box expansion with 300 cards.",
+      "thumbnail": "https://placehold.co/600x400/FF0000/FFFFFF?text=Red+Box",
+      "images": [
+        "https://placehold.co/600x400/FF0000/FFFFFF?text=Red+Box"
+      ],
+      "options": [
+        {
+          "title": "Edition"
+        }
+      ],
+      "variants": [
+        {
+          "title": "Standard",
+          "sku": "CAH-RED-001",
+          "inventory_quantity": 500,
+          "prices": [
+            {
+              "amount": 2000,
+              "currency_code": "usd"
+            }
+          ],
+          "options": [
+            {
+              "value": "Standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Blue Box",
+      "handle": "blue-box",
+      "description": "The Blue Box expansion with 300 cards.",
+      "thumbnail": "https://placehold.co/600x400/0000FF/FFFFFF?text=Blue+Box",
+      "images": [
+        "https://placehold.co/600x400/0000FF/FFFFFF?text=Blue+Box"
+      ],
+      "options": [
+        {
+          "title": "Edition"
+        }
+      ],
+      "variants": [
+        {
+          "title": "Standard",
+          "sku": "CAH-BLUE-001",
+          "inventory_quantity": 500,
+          "prices": [
+            {
+              "amount": 2000,
+              "currency_code": "usd"
+            }
+          ],
+          "options": [
+            {
+              "value": "Standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Green Box",
+      "handle": "green-box",
+      "description": "The Green Box expansion with 300 cards.",
+      "thumbnail": "https://placehold.co/600x400/006400/FFFFFF?text=Green+Box",
+      "images": [
+        "https://placehold.co/600x400/006400/FFFFFF?text=Green+Box"
+      ],
+      "options": [
+        {
+          "title": "Edition"
+        }
+      ],
+      "variants": [
+        {
+          "title": "Standard",
+          "sku": "CAH-GREEN-001",
+          "inventory_quantity": 500,
+          "prices": [
+            {
+              "amount": 2000,
+              "currency_code": "usd"
+            }
+          ],
+          "options": [
+            {
+              "value": "Standard"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
